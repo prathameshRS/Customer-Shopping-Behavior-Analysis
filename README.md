@@ -193,7 +193,3 @@ The Power BI dashboard provides an interactive view of:
 🔗 [LinkedIn](https://www.linkedin.com/in/prathamesh-sahastrabuddhe2003/)
 
 ---
-
-## 📄 License
-
-This project is licensed under the [MIT License](LICENSE).
