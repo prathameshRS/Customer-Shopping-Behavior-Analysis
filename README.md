@@ -1,4 +1,4 @@
-# 🛍️ Customer Shopping Behavior Analysis
+# 🛍️ Customer Shopping Behavior Analysis.
 
 A data analytics project exploring customer shopping behavior using transactional data from **3,900 purchases** across multiple product categories. The project uncovers insights into spending patterns, customer segmentation, product preferences, and subscription behavior to guide strategic business decisions.
 
